@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trabalho: Campo e Cidade</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        h2 {
+            color: #2e7d32;
+            border-bottom: 2px solid #2e7d32;
+            padding-bottom: 0.5rem;
+        }
+        .galeria-imagens {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: space-between;
+            margin-top: 1.5rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .item-imagem {
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+        }
+        .item-imagem img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 6px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+        }
+        .item-imagem p {
+            font-weight: bold;
+            margin-top: 0.5rem;
+            color: #555;
+        }
+        .botoes {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        button {
+            padding: 0.7rem 1.5rem;
+            font-size: 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+            color: white;
+            font-weight: 500;
+        }
+        .btn-campo {
+            background-color: #4caf50; /* Verde do seu print */
+        }
+        .btn-campo:hover { background-color: #388e3c; }
+        .btn-cidade {
+            background-color: #2196f3; /* Azul do seu print */
+        }
+        .btn-cidade:hover { background-color: #1976d2; }
+        
+        /* Caixa onde a explicação vai aparecer quando clicar */
+        #resultado {
+            margin-top: 1.5rem;
+            padding: 1.5rem;
+            border-radius: 6px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            display: none; /* Começa escondido */
+        }
+        #titulo-info {
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>A Relação entre o Campo e a Cidade</h1>
+        <p>Entendendo o espaço rural e o espaço urbano</p>
+    </header>
+
+    <main>
+        <section class="container">
+            <h2>Introdução</h2>
+            <p>O <strong>campo (espace rural)</strong> e a <strong>cidade (espaço urbano)</strong> possuem características diferentes, mas são totalmente dependentes um do outro. Enquanto o campo foca na produção de matérias-primas e alimentos, a cidade concentra as indústrias, comércios e serviços tecnológicos.</p>
+            
+            <div class="galeria-imagens">
+                <div class="item-imagem">
+                    <img src="campo.jpeg" alt="Paisagem do Campo">
+                    <p>O Campo</p>
+                </div>
+                <div class="item-imagem">
+                    <img src="cidade.avif" alt="Paisagem da Cidade">
+                    <p>A Cidade</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2>Explore as Características</h2>
+            <p>Clique nos botões abaixo para interagir e descobrir os pontos principais de cada ambiente:</p>
+            
+            <div class="botoes">
+                <button class="btn-campo" onclick="mostrarInfo('campo')">Ver sobre o Campo</button>
+                <button class="btn-cidade" onclick="mostrarInfo('cidade')">Ver sobre a Cidade</button>
+            </div>
+
+            <div id="resultado">
+                <h3 id="titulo-info"></h3>
+                <p id="texto-info"></p>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2>Interdependência</h2>
+            <p>Atualmente, a linha que divide o campo e a cidade é sutil. O campo utiliza máquinas e tecnologias desenvolvidas na cidade, e a cidade consome tudo o que é plantado e colhido no campo. É uma parceria essencial para o funcionamento da sociedade!</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
